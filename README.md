@@ -2,6 +2,7 @@
 
 I spend way too many hours tweaking combat effects until the anticipation, hit-stop, and dissipation actually feel heavy. Everything here runs in-engine at 60fps (UE5, Unity, Godot 4) with synced 48kHz SFX — built to drop straight into a playable project, not just offline renders.
 
+- **6-VFX Full Reel (60fps + SFX):** [I Spent 200 Hours Rebuilding 6 Boss Ultimates From Scratch — Watch on YouTube](https://youtu.be/Dg-U_1bBXxA)
 - **All Packs (itch.io):** [https://blvesky.itch.io](https://blvesky.itch.io)
 - **Water Sword Kit (14 Skills):** [Tidebreak on itch.io](https://blvesky.itch.io/tidebreak-water-sword-vfx)
 - **Custom Combat / Boss VFX:** `yuwentiangsd@outlook.com`
